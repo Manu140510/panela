@@ -1,0 +1,147 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(./img.webp); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #c9d1d9;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.calculator {
+    background-color: #161b2285; 
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    max-width: 400px;
+    width: 100%;
+}
+
+
+.display {
+    width: 100%;
+    height: 60px;
+    background-color: #24292f;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: right;
+    font-size: 2.5rem;
+    color: #37ff1491; 
+    padding: 0 15px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    background-color: #2b313a91;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    color: #c9d1d9;
+    padding: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 4px #1c2128;
+}
+
+.btn:hover {
+    background-color: #39424e;
+}
+
+.btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px #1c2128;
+}
+
+
+.operation, .clear, .equal {
+    color: #0d1117;
+    font-weight: bold;
+}
+
+.operation {
+    background-color: #37ff1490; 
+    box-shadow: 0 4px #1f850aa1;
+}
+
+.operation:hover {
+    background-color: #5dff4490;
+}
+
+.operation:active {
+    box-shadow: 0 2px #1f850aa5;
+}
+
+
+.equal {
+    grid-column: span 2;
+    background-color: #ff9900b1;
+    color: #0d1117b8;
+    box-shadow: 0 4px #b86c00;
+}
+
+.equal:hover {
+    background-color: #ffa726;
+}
+
+.equal:active {
+    box-shadow: 0 2px #b86c00;
+}
+
+
+.clear {
+    background-color: #f44336b0; 
+    color: #fff;
+    box-shadow: 0 4px #b71c1c;
+}
+
+.clear:hover {
+    background-color: #ef5350;
+}
+
+.clear:active {
+    box-shadow: 0 2px #b71c1c;
+}
+
+
+.function {
+    background-color: #22272ea2;
+    font-size: 1rem;
+    color: #39FF14; 
+    box-shadow: 0 4px #161b22;
+}
+
+.function:hover {
+    background-color: #2d333b;
+}
+
+.function:active {
+    box-shadow: 0 2px #161b22;
+}
+
+
+@media (max-width: 500px) {
+    .buttons {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .btn {
+        font-size: 1.2rem;
+        padding: 15px;
+    }
+
+    .display {
+        font-size: 2rem;
+    }
+}
